@@ -87,6 +87,7 @@ return [
             'description' => $lll . 'tx_index_domain_model_configuration.skip_no_search_pages.description',
             'config' => [
                 'type' => 'check',
+                'default' => 1,
             ],
         ],
         'content_indexing' => [
